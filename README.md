@@ -5,6 +5,7 @@ This repo will host the slides that speakers have shared with us from 2024 onwar
 - [2024 Slides](2024/README.md)
 - [2025 Slides](2025/README.md)
 - [2026 Slides](2026/README.md)
+- [2027 Slides](2027/README.md)
 
 ## Contributing
 
